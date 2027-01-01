@@ -1,0 +1,336 @@
+{
+  "dataset_version": "puzzles_v1",
+  "created_at_utc": "2026-12-29T01:24:54.803434+00:00",
+  "source": {
+    "url": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+    "local_file": "data/raw/lichess_db_puzzle.csv.zst",
+    "size_bytes": 311006374,
+    "sha256": "5ca83388981ff2f480ebc2e18f532bef820ec89312ec0583cd5c19a9d52ef12a",
+    "csv_columns": [
+      "PuzzleId",
+      "FEN",
+      "Moves",
+      "Rating",
+      "RatingDeviation",
+      "Popularity",
+      "NbPlays",
+      "Themes",
+      "GameUrl",
+      "OpeningTags",
+      "DailyDate"
+    ],
+    "http_headers": "HTTP/2 200 \nserver: nginx\ndate: Tue, 29 Dec 2026 01:15:40 GMT\ncontent-type: application/octet-stream\ncontent-length: 311006374\nlast-modified: Tue, 01 Dec 2026 20:55:29 GMT\netag: \"6b0f3441-128994a6\"\nstrict-transport-security: max-age=63072000; includeSubDomains; preload\nx-frame-options: DENY\naccept-ranges: bytes"
+  },
+  "config": {
+    "seed": 3165305525,
+    "rating_tiers": [
+      {
+        "name": "beginner",
+        "min_rating": null,
+        "max_rating": 999
+      },
+      {
+        "name": "intermediate",
+        "min_rating": 1000,
+        "max_rating": 1499
+      },
+      {
+        "name": "advanced",
+        "min_rating": 1500,
+        "max_rating": 1999
+      },
+      {
+        "name": "expert",
+        "min_rating": 2000,
+        "max_rating": null
+      }
+    ],
+    "per_tier_per_side": 50,
+    "total_target": 400,
+    "min_nb_plays": 1000,
+    "min_popularity": 80,
+    "max_rating_deviation": 85,
+    "min_pv_len_after_premove": 2,
+    "max_pv_len_after_premove_exclusive": 6,
+    "allow_mate_in_1": false,
+    "reservoir_size_per_bucket": 500
+  },
+  "funnel_counts": {
+    "total_rows": 6217718,
+    "pass_nb_plays": 1931809,
+    "pass_popularity": 1923714,
+    "pass_rating_deviation": 1675367,
+    "pass_pv_len": 1440136,
+    "pass_no_mate_in_1_tag": 1440136
+  },
+  "eligible_by_bucket": {
+    "advanced:black": 299652,
+    "advanced:white": 324374,
+    "beginner:black": 22989,
+    "beginner:white": 24481,
+    "expert:black": 82127,
+    "expert:white": 93147,
+    "intermediate:black": 287748,
+    "intermediate:white": 305618
+  },
+  "validation_drops": {},
+  "output": {
+    "jsonl_path": "data/puzzles_v1.jsonl",
+    "jsonl_sha256": "a0744f5567f037f73584a75195013dab5fda66477dfe30f84d7409bc6a20206f",
+    "item_count": 400,
+    "tier_side_counts": {
+      "advanced:black": 50,
+      "advanced:white": 50,
+      "beginner:black": 50,
+      "beginner:white": 50,
+      "expert:black": 50,
+      "expert:white": 50,
+      "intermediate:black": 50,
+      "intermediate:white": 50
+    },
+    "pv_len_distribution": {
+      "3": 250,
+      "5": 150
+    },
+    "pv_len_by_tier": {
+      "beginner": {
+        "3": 84,
+        "5": 16
+      },
+      "intermediate": {
+        "3": 63,
+        "5": 37
+      },
+      "advanced": {
+        "3": 61,
+        "5": 39
+      },
+      "expert": {
+        "3": 42,
+        "5": 58
+      }
+    },
+    "top_themes_overall": [
+      [
+        "short",
+        247
+      ],
+      [
+        "endgame",
+        193
+      ],
+      [
+        "crushing",
+        188
+      ],
+      [
+        "middlegame",
+        180
+      ],
+      [
+        "long",
+        150
+      ],
+      [
+        "advantage",
+        124
+      ],
+      [
+        "mate",
+        85
+      ],
+      [
+        "fork",
+        72
+      ],
+      [
+        "mateIn2",
+        67
+      ],
+      [
+        "master",
+        49
+      ],
+      [
+        "sacrifice",
+        36
+      ],
+      [
+        "kingsideAttack",
+        33
+      ],
+      [
+        "pin",
+        30
+      ],
+      [
+        "advancedPawn",
+        30
+      ],
+      [
+        "rookEndgame",
+        29
+      ]
+    ],
+    "top_themes_by_tier": {
+      "beginner": [
+        [
+          "short",
+          83
+        ],
+        [
+          "endgame",
+          52
+        ],
+        [
+          "crushing",
+          41
+        ],
+        [
+          "middlegame",
+          41
+        ],
+        [
+          "mate",
+          40
+        ],
+        [
+          "mateIn2",
+          36
+        ],
+        [
+          "fork",
+          30
+        ],
+        [
+          "advantage",
+          18
+        ]
+      ],
+      "intermediate": [
+        [
+          "short",
+          62
+        ],
+        [
+          "endgame",
+          48
+        ],
+        [
+          "middlegame",
+          47
+        ],
+        [
+          "crushing",
+          44
+        ],
+        [
+          "long",
+          37
+        ],
+        [
+          "advantage",
+          33
+        ],
+        [
+          "mate",
+          22
+        ],
+        [
+          "mateIn2",
+          16
+        ]
+      ],
+      "advanced": [
+        [
+          "short",
+          61
+        ],
+        [
+          "crushing",
+          47
+        ],
+        [
+          "endgame",
+          45
+        ],
+        [
+          "middlegame",
+          42
+        ],
+        [
+          "long",
+          39
+        ],
+        [
+          "advantage",
+          36
+        ],
+        [
+          "mate",
+          17
+        ],
+        [
+          "fork",
+          13
+        ]
+      ],
+      "expert": [
+        [
+          "long",
+          58
+        ],
+        [
+          "crushing",
+          56
+        ],
+        [
+          "middlegame",
+          50
+        ],
+        [
+          "endgame",
+          48
+        ],
+        [
+          "short",
+          41
+        ],
+        [
+          "advantage",
+          37
+        ],
+        [
+          "quietMove",
+          13
+        ],
+        [
+          "fork",
+          13
+        ]
+      ]
+    },
+    "rating_summary_by_tier": {
+      "beginner": {
+        "min": 603,
+        "max": 999,
+        "mean": 935.4
+      },
+      "intermediate": {
+        "min": 1020,
+        "max": 1495,
+        "mean": 1279.9
+      },
+      "advanced": {
+        "min": 1515,
+        "max": 1996,
+        "mean": 1722.8
+      },
+      "expert": {
+        "min": 2002,
+        "max": 2644,
+        "mean": 2149.9
+      }
+    }
+  }
+}

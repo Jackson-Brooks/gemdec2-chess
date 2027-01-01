@@ -1,0 +1,439 @@
+{
+  "config": {
+    "run_id": "gemini-decision-2__fen__all400",
+    "dataset": "data/puzzles_v1.jsonl",
+    "dataset_sha256": "a0744f5567f037f73584a75195013dab5fda66477dfe30f84d7409bc6a20206f",
+    "endpoint": "https://opencode.ai/inference/go/systemone/v1/systemone",
+    "model": "gemini-decision-2",
+    "tier_filter": null,
+    "limit": null,
+    "representation": "fen",
+    "state_template_sha256": "bc35b11b87cc4d232d49d6a660088f7bae957c00fe7314b54726c84ea4eb403a",
+    "instructions": "Choose the single best legal move in UCI notation for the side to play.",
+    "criteria_format": "Play <uci> (all python-chess legal moves, sorted alphabetically, zero SAN/check hints)",
+    "price_input_per_m": 0.1,
+    "concurrency": 4,
+    "timeout_s": 60
+  },
+  "finished_at_utc": "2026-12-29T23:07:31.048688+00:00",
+  "wall_time_s": 22.99,
+  "n": 400,
+  "completed": 400,
+  "outcomes": {
+    "correct": 195,
+    "wrong_legal": 205
+  },
+  "overall": {
+    "count": 400,
+    "completed": 400,
+    "correct": 195,
+    "accuracy": 0.4875,
+    "random_baseline": 0.0483,
+    "top3_accuracy": 0.6925,
+    "top5_accuracy": 0.77,
+    "mean_gold_rank": 5.19,
+    "mean_gold_prob": 0.2438,
+    "outcomes": {
+      "correct": 195,
+      "wrong_legal": 205
+    }
+  },
+  "by_tier": {
+    "beginner": {
+      "count": 100,
+      "completed": 100,
+      "correct": 66,
+      "accuracy": 0.66,
+      "random_baseline": 0.0512,
+      "top3_accuracy": 0.82,
+      "top5_accuracy": 0.85,
+      "mean_gold_rank": 3.19,
+      "mean_gold_prob": 0.3381,
+      "outcomes": {
+        "correct": 66,
+        "wrong_legal": 34
+      }
+    },
+    "intermediate": {
+      "count": 100,
+      "completed": 100,
+      "correct": 50,
+      "accuracy": 0.5,
+      "random_baseline": 0.0366,
+      "top3_accuracy": 0.64,
+      "top5_accuracy": 0.75,
+      "mean_gold_rank": 5.96,
+      "mean_gold_prob": 0.2222,
+      "outcomes": {
+        "correct": 50,
+        "wrong_legal": 50
+      }
+    },
+    "advanced": {
+      "count": 100,
+      "completed": 100,
+      "correct": 37,
+      "accuracy": 0.37,
+      "random_baseline": 0.0526,
+      "top3_accuracy": 0.7,
+      "top5_accuracy": 0.72,
+      "mean_gold_rank": 5.52,
+      "mean_gold_prob": 0.2045,
+      "outcomes": {
+        "correct": 37,
+        "wrong_legal": 63
+      }
+    },
+    "expert": {
+      "count": 100,
+      "completed": 100,
+      "correct": 42,
+      "accuracy": 0.42,
+      "random_baseline": 0.0528,
+      "top3_accuracy": 0.61,
+      "top5_accuracy": 0.76,
+      "mean_gold_rank": 6.1,
+      "mean_gold_prob": 0.2106,
+      "outcomes": {
+        "wrong_legal": 58,
+        "correct": 42
+      }
+    }
+  },
+  "by_side": {
+    "white": {
+      "count": 200,
+      "completed": 200,
+      "correct": 97,
+      "accuracy": 0.485,
+      "random_baseline": 0.0485,
+      "top3_accuracy": 0.67,
+      "top5_accuracy": 0.76,
+      "mean_gold_rank": 5.71,
+      "mean_gold_prob": 0.2434,
+      "outcomes": {
+        "correct": 97,
+        "wrong_legal": 103
+      }
+    },
+    "black": {
+      "count": 200,
+      "completed": 200,
+      "correct": 98,
+      "accuracy": 0.49,
+      "random_baseline": 0.048,
+      "top3_accuracy": 0.715,
+      "top5_accuracy": 0.78,
+      "mean_gold_rank": 4.68,
+      "mean_gold_prob": 0.2443,
+      "outcomes": {
+        "wrong_legal": 102,
+        "correct": 98
+      }
+    }
+  },
+  "by_pv_len": {
+    "3": {
+      "count": 250,
+      "completed": 250,
+      "correct": 128,
+      "accuracy": 0.512,
+      "random_baseline": 0.0459,
+      "top3_accuracy": 0.72,
+      "top5_accuracy": 0.792,
+      "mean_gold_rank": 4.67,
+      "mean_gold_prob": 0.2588,
+      "outcomes": {
+        "correct": 128,
+        "wrong_legal": 122
+      }
+    },
+    "5": {
+      "count": 150,
+      "completed": 150,
+      "correct": 67,
+      "accuracy": 0.4467,
+      "random_baseline": 0.0522,
+      "top3_accuracy": 0.6467,
+      "top5_accuracy": 0.7333,
+      "mean_gold_rank": 6.06,
+      "mean_gold_prob": 0.2188,
+      "outcomes": {
+        "correct": 67,
+        "wrong_legal": 83
+      }
+    }
+  },
+  "by_theme": {
+    "short": {
+      "count": 247,
+      "completed": 247,
+      "correct": 127,
+      "accuracy": 0.5142,
+      "random_baseline": 0.0458,
+      "top3_accuracy": 0.7206,
+      "top5_accuracy": 0.7895,
+      "mean_gold_rank": 4.7,
+      "mean_gold_prob": 0.2588,
+      "outcomes": {
+        "correct": 127,
+        "wrong_legal": 120
+      }
+    },
+    "endgame": {
+      "count": 193,
+      "completed": 193,
+      "correct": 94,
+      "accuracy": 0.487,
+      "random_baseline": 0.0643,
+      "top3_accuracy": 0.715,
+      "top5_accuracy": 0.7876,
+      "mean_gold_rank": 4.78,
+      "mean_gold_prob": 0.2571,
+      "outcomes": {
+        "correct": 94,
+        "wrong_legal": 99
+      }
+    },
+    "crushing": {
+      "count": 188,
+      "completed": 188,
+      "correct": 94,
+      "accuracy": 0.5,
+      "random_baseline": 0.0601,
+      "top3_accuracy": 0.7021,
+      "top5_accuracy": 0.7819,
+      "mean_gold_rank": 4.97,
+      "mean_gold_prob": 0.2595,
+      "outcomes": {
+        "correct": 94,
+        "wrong_legal": 94
+      }
+    },
+    "middlegame": {
+      "count": 180,
+      "completed": 180,
+      "correct": 85,
+      "accuracy": 0.4722,
+      "random_baseline": 0.0334,
+      "top3_accuracy": 0.65,
+      "top5_accuracy": 0.7389,
+      "mean_gold_rank": 5.93,
+      "mean_gold_prob": 0.2176,
+      "outcomes": {
+        "correct": 85,
+        "wrong_legal": 95
+      }
+    },
+    "long": {
+      "count": 150,
+      "completed": 150,
+      "correct": 67,
+      "accuracy": 0.4467,
+      "random_baseline": 0.0522,
+      "top3_accuracy": 0.6467,
+      "top5_accuracy": 0.7333,
+      "mean_gold_rank": 6.06,
+      "mean_gold_prob": 0.2188,
+      "outcomes": {
+        "correct": 67,
+        "wrong_legal": 83
+      }
+    },
+    "advantage": {
+      "count": 124,
+      "completed": 124,
+      "correct": 56,
+      "accuracy": 0.4516,
+      "random_baseline": 0.0376,
+      "top3_accuracy": 0.6452,
+      "top5_accuracy": 0.7177,
+      "mean_gold_rank": 6.05,
+      "mean_gold_prob": 0.2285,
+      "outcomes": {
+        "correct": 56,
+        "wrong_legal": 68
+      }
+    },
+    "mate": {
+      "count": 85,
+      "completed": 85,
+      "correct": 44,
+      "accuracy": 0.5176,
+      "random_baseline": 0.0374,
+      "top3_accuracy": 0.7412,
+      "top5_accuracy": 0.8118,
+      "mean_gold_rank": 4.52,
+      "mean_gold_prob": 0.2309,
+      "outcomes": {
+        "wrong_legal": 41,
+        "correct": 44
+      }
+    },
+    "fork": {
+      "count": 72,
+      "completed": 72,
+      "correct": 42,
+      "accuracy": 0.5833,
+      "random_baseline": 0.0341,
+      "top3_accuracy": 0.7917,
+      "top5_accuracy": 0.8472,
+      "mean_gold_rank": 4.36,
+      "mean_gold_prob": 0.2897,
+      "outcomes": {
+        "correct": 42,
+        "wrong_legal": 30
+      }
+    },
+    "mateIn2": {
+      "count": 67,
+      "completed": 67,
+      "correct": 33,
+      "accuracy": 0.4925,
+      "random_baseline": 0.037,
+      "top3_accuracy": 0.7463,
+      "top5_accuracy": 0.8358,
+      "mean_gold_rank": 3.78,
+      "mean_gold_prob": 0.2302,
+      "outcomes": {
+        "wrong_legal": 34,
+        "correct": 33
+      }
+    },
+    "master": {
+      "count": 49,
+      "completed": 49,
+      "correct": 22,
+      "accuracy": 0.449,
+      "random_baseline": 0.0549,
+      "top3_accuracy": 0.6327,
+      "top5_accuracy": 0.7755,
+      "mean_gold_rank": 5.45,
+      "mean_gold_prob": 0.2341,
+      "outcomes": {
+        "correct": 22,
+        "wrong_legal": 27
+      }
+    },
+    "sacrifice": {
+      "count": 36,
+      "completed": 36,
+      "correct": 10,
+      "accuracy": 0.2778,
+      "random_baseline": 0.0297,
+      "top3_accuracy": 0.3333,
+      "top5_accuracy": 0.4167,
+      "mean_gold_rank": 12.19,
+      "mean_gold_prob": 0.1133,
+      "outcomes": {
+        "correct": 10,
+        "wrong_legal": 26
+      }
+    },
+    "kingsideAttack": {
+      "count": 33,
+      "completed": 33,
+      "correct": 15,
+      "accuracy": 0.4545,
+      "random_baseline": 0.0264,
+      "top3_accuracy": 0.6364,
+      "top5_accuracy": 0.6667,
+      "mean_gold_rank": 6.42,
+      "mean_gold_prob": 0.2184,
+      "outcomes": {
+        "correct": 15,
+        "wrong_legal": 18
+      }
+    },
+    "pin": {
+      "count": 30,
+      "completed": 30,
+      "correct": 17,
+      "accuracy": 0.5667,
+      "random_baseline": 0.038,
+      "top3_accuracy": 0.7,
+      "top5_accuracy": 0.8,
+      "mean_gold_rank": 5.03,
+      "mean_gold_prob": 0.2647,
+      "outcomes": {
+        "correct": 17,
+        "wrong_legal": 13
+      }
+    },
+    "advancedPawn": {
+      "count": 30,
+      "completed": 30,
+      "correct": 16,
+      "accuracy": 0.5333,
+      "random_baseline": 0.0752,
+      "top3_accuracy": 0.8,
+      "top5_accuracy": 0.9,
+      "mean_gold_rank": 2.87,
+      "mean_gold_prob": 0.2864,
+      "outcomes": {
+        "correct": 16,
+        "wrong_legal": 14
+      }
+    },
+    "rookEndgame": {
+      "count": 29,
+      "completed": 29,
+      "correct": 10,
+      "accuracy": 0.3448,
+      "random_baseline": 0.0707,
+      "top3_accuracy": 0.5517,
+      "top5_accuracy": 0.6897,
+      "mean_gold_rank": 5.86,
+      "mean_gold_prob": 0.1847,
+      "outcomes": {
+        "wrong_legal": 19,
+        "correct": 10
+      }
+    }
+  },
+  "num_legal_moves": {
+    "count": 400,
+    "total": 12220,
+    "mean": 30.55,
+    "median": 33.0,
+    "p95": 47
+  },
+  "log_loss": {
+    "count": 400,
+    "total": 869.3542,
+    "mean": 2.1734,
+    "median": 1.5969,
+    "p95": 5.7738
+  },
+  "brier": {
+    "count": 400,
+    "total": 290.6831,
+    "mean": 0.7267,
+    "median": 0.7203,
+    "p95": 1.2094
+  },
+  "latency_s": {
+    "count": 400,
+    "total": 120.612,
+    "mean": 0.3015,
+    "median": 0.281,
+    "p95": 0.432
+  },
+  "tokens": {
+    "input": {
+      "count": 400,
+      "total": 220730,
+      "mean": 551.825,
+      "median": 584.5,
+      "p95": 785
+    },
+    "output": {
+      "count": 400,
+      "total": 0,
+      "mean": 0,
+      "median": 0.0,
+      "p95": 0
+    }
+  },
+  "estimated_cost_usd": 0.022073
+}

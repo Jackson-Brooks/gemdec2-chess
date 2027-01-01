@@ -1,0 +1,106 @@
+{
+  "dataset_version": "super_expert_v1",
+  "created_at_utc": "2026-12-29T23:10:04.080418+00:00",
+  "source": {
+    "url": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+    "local_file": "data/raw/lichess_db_puzzle.csv.zst",
+    "sha256": "5ca83388981ff2f480ebc2e18f532bef820ec89312ec0583cd5c19a9d52ef12a"
+  },
+  "config": {
+    "seed": 2868015450,
+    "tier_name": "super_expert",
+    "min_rating": 2600,
+    "per_side": 50,
+    "total_target": 100,
+    "min_nb_plays": 1000,
+    "min_popularity": 80,
+    "max_rating_deviation": 85,
+    "min_pv_len_after_premove": 2,
+    "max_pv_len_after_premove_exclusive": 6,
+    "allow_mate_in_1": false,
+    "excluded_jsonl": "data/puzzles_v1.jsonl"
+  },
+  "funnel_counts": {
+    "total_rows": 6217718,
+    "rating_gte_min": 153583,
+    "pass_nb_plays": 32708,
+    "pass_popularity": 32697,
+    "pass_rating_deviation": 1810,
+    "pass_pv_len": 1045,
+    "pass_no_mate_in_1_tag": 1045,
+    "skipped_excluded_id": 1
+  },
+  "eligible_by_side": {
+    "black": 500,
+    "white": 544
+  },
+  "validation_drops": {},
+  "output": {
+    "jsonl_path": "data/super_expert_v1.jsonl",
+    "jsonl_sha256": "73845ae3b9a8d32819559bfe25828cc6fdbec97984ebd1ca76b4cc758c8f8a10",
+    "item_count": 100,
+    "side_counts": {
+      "white": 50,
+      "black": 50
+    },
+    "pv_len_distribution": {
+      "3": 33,
+      "5": 67
+    },
+    "rating_summary": {
+      "min": 2600,
+      "max": 2792,
+      "mean": 2659.9
+    },
+    "top_themes": [
+      [
+        "crushing",
+        70
+      ],
+      [
+        "long",
+        67
+      ],
+      [
+        "endgame",
+        57
+      ],
+      [
+        "middlegame",
+        43
+      ],
+      [
+        "short",
+        33
+      ],
+      [
+        "advantage",
+        29
+      ],
+      [
+        "defensiveMove",
+        19
+      ],
+      [
+        "master",
+        16
+      ],
+      [
+        "advancedPawn",
+        13
+      ],
+      [
+        "sacrifice",
+        11
+      ],
+      [
+        "quietMove",
+        11
+      ],
+      [
+        "pin",
+        9
+      ]
+    ]
+  }
+}
